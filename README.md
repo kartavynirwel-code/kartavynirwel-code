@@ -1,5 +1,5 @@
 # Hi, I'm Kartavya Nirwel 👋
-### ☕ Java Backend Developer | 🐳 DevOps/DevSecOps Engineer | ☁️ AWS Certified
+### ☕ 🐳 DevOps/DevSecOps Engineer | ☁️ AWS Certified | Java Backend Developer
 
 ---
 
